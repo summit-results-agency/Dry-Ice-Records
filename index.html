@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dry Ice Records | Independent Record Label</title>
+<meta name="description" content="Dry Ice Records is an independent record label and production house. Now signing artists.">
+<meta name="theme-color" content="#05050a">
+<meta property="og:title" content="Dry Ice Records | Independent Record Label">
+<meta property="og:description" content="Dry Ice Records is an independent record label and production house. Now signing artists.">
+<meta property="og:image" content="img/logo.webp">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:120px 0 90px;overflow:hidden;isolation:isolate}
+.hero .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-3;opacity:.5;animation:slowzoom 20s ease-out forwards;transform:scale(1.1)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(ellipse 60% 70% at 72% 45%,rgba(79,184,255,.22),transparent 70%),radial-gradient(ellipse 50% 60% at 85% 80%,rgba(109,60,240,.3),transparent 70%),linear-gradient(90deg,rgba(5,5,10,.96) 0%,rgba(5,5,10,.75) 45%,rgba(5,5,10,.35) 100%)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:200px;background:linear-gradient(transparent,var(--bg));z-index:-1}
+.hero .smoke{z-index:-1}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(44px,6.2vw,92px);max-width:12ch}
+.hero .lead{max-width:46ch;margin-bottom:34px}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 10px;border-radius:999px;border:1px solid rgba(143,220,255,.3);background:rgba(143,220,255,.07);font-weight:600;font-size:14px;margin-bottom:26px;color:#dff3ff}
+.pill b{width:10px;height:10px;border-radius:50%;background:#5dffb1;box-shadow:0 0 0 0 rgba(93,255,177,.6);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(93,255,177,0)}100%{box-shadow:0 0 0 0 rgba(93,255,177,0)}}
+.hero-logo{position:relative;justify-self:center;width:min(100%,560px);transform:translate(var(--px,0),var(--py,0));transition:transform .4s ease-out}
+.hero-logo img{width:100%;height:auto;animation:float 6s ease-in-out infinite;filter:drop-shadow(0 30px 60px rgba(79,184,255,.35)) drop-shadow(0 0 40px rgba(157,107,255,.25))}
+.hero-logo::before{content:"";position:absolute;inset:12%;border-radius:50%;background:radial-gradient(circle,rgba(143,220,255,.35),rgba(109,60,240,.2) 45%,transparent 70%);filter:blur(30px);animation:pulse 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-16px)}}
+@keyframes pulse{50%{opacity:.6;transform:scale(1.08)}}
+.scrollcue{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);width:28px;height:46px;border-radius:20px;border:2px solid rgba(255,255,255,.3)}
+.scrollcue::after{content:"";position:absolute;left:50%;top:9px;width:4px;height:9px;margin-left:-2px;border-radius:2px;background:var(--ice);animation:cue 1.8s infinite}
+@keyframes cue{to{transform:translateY(14px);opacity:0}}
+.mosaic{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:280px 280px;gap:18px}
+.mosaic .photo{aspect-ratio:auto;height:100%}
+.mosaic .photo:first-child{grid-row:span 2}
+.mosaic .photo:nth-child(4){grid-column:span 2}
+@media(max-width:900px){.mosaic{grid-template-columns:1fr 1fr;grid-template-rows:none;grid-auto-rows:150px;gap:10px}.mosaic .photo:first-child{grid-row:span 1;grid-column:span 2}.mosaic .photo:nth-child(4){grid-column:span 2}}
+@media(max-width:900px){.hgrid{grid-template-columns:minmax(0,1fr)}.hero{min-height:0;padding:140px 0 64px}.hero .bgimg{opacity:.65;object-position:70% 50%}.hero::before{background:linear-gradient(180deg,rgba(5,5,10,.55),rgba(5,5,10,.8) 60%,rgba(5,5,10,.95))}.hero-logo,.scrollcue{display:none}.hero h1{font-size:36px;letter-spacing:-.012em;line-height:1.12}.hero{padding:120px 0 52px}.pill{font-size:13px;margin-bottom:20px}}
+.stat-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:40px}
+.stat-row div{border-left:2px solid;border-image:var(--grad) 1;padding-left:18px}
+.stat-row b{display:block;font-family:'Inter Tight';font-size:22px;color:#fff}
+.stat-row span{color:var(--dim);font-size:14.5px}
+@media(max-width:600px){.stat-row{grid-template-columns:minmax(0,1fr);gap:14px;margin-top:28px}}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Dry Ice Records home"><img src="img/logo-sm.webp" alt="Dry Ice Records logo" width="54" height="49"><span>DRY ICE RECORDS</span></a>
+    <nav class="links" aria-label="Main"><a href="index.html" class="on">Home</a><a href="label.html">The Label</a><a href="services.html">Services</a><a href="artists.html">Artists</a><a href="contact.html">Contact</a><a class="btn btn-primary" href="submit.html">Submit Music</a></nav>
+    <button class="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<main>
+
+<section class="hero">
+  <img class="bgimg" src="img/hero.webp" alt="" fetchpriority="high">
+  <canvas class="smoke" aria-hidden="true"></canvas>
+  <div class="wrap hgrid">
+    <div>
+      <div class="pill rv"><b></b> Now signing new artists</div>
+      <h1 class="rv d1">Independent label and <span class="ice-text">production house</span>.</h1>
+      <p class="lead rv d2">We sign artists, produce their records in house, and handle the release from start to finish.</p>
+      <div class="btns rv d3"><a class="btn btn-primary" href="submit.html">Submit your music <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-ghost" href="label.html">Explore the label</a></div>
+    </div>
+    <div class="hero-logo rv d2"><img src="img/logo.webp" alt="Dry Ice Records logo: an ice cube in blue and violet flames with a microphone" width="900" height="814"></div>
+  </div>
+  <div class="scrollcue" aria-hidden="true"></div>
+</section>
+<div class="marquee" aria-hidden="true"><div class="track"><span>Now Signing<i></i></span><span>Record<i></i></span><span>Produce<i></i></span><span>Release<i></i></span><span>Develop<i></i></span><span>Distribute<i></i></span><span>Promote<i></i></span><span>Now Signing<i></i></span><span>Record<i></i></span><span>Produce<i></i></span><span>Release<i></i></span><span>Develop<i></i></span><span>Distribute<i></i></span><span>Promote<i></i></span><span>Now Signing<i></i></span><span>Record<i></i></span><span>Produce<i></i></span><span>Release<i></i></span><span>Develop<i></i></span><span>Distribute<i></i></span><span>Promote<i></i></span><span>Now Signing<i></i></span><span>Record<i></i></span><span>Produce<i></i></span><span>Release<i></i></span><span>Develop<i></i></span><span>Distribute<i></i></span><span>Promote<i></i></span></div></div>
+<section class="band">
+  <div class="wrap split">
+    <div class="glow-frame rv"><div class="photo"><img src="img/rapper.webp" alt="Artist performing live with microphone in front of a crowd" loading="lazy"><span class="tag">Artists first</span></div></div>
+    <div>
+      <span class="kicker rv">The label</span>
+      <h2 class="rv d1">A record label built like a <span class="ice-text">production house</span>.</h2>
+      <p class="lead rv d2">Most labels sign you and send you somewhere else to make the music. We make it in house. Production, engineering, release and promotion all sit under one roof, so nothing gets lost between steps.</p>
+      <ul class="ticks rv d3">
+        <li>One team from the first session to release day</li>
+        <li>Records mixed and mastered to commercial standard</li>
+        <li>Clear communication and terms you understand before you sign</li>
+      </ul>
+      <a class="btn btn-ghost rv d4" href="label.html">Our story <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+<section class="band" style="background:linear-gradient(180deg,var(--bg),var(--bg2) 40%,var(--bg))">
+  <div class="wrap">
+    <div class="shead"><div><span class="kicker rv">What we do</span><h2 class="rv d1">What we do.</h2></div><a class="btn btn-ghost rv d2" href="services.html">All services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <div class="grid g3"><a href="services.html" class="card rv d1"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 21c0-3.9 3.1-7 7-7s7 3.1 7 7"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14c2.4.8 4 3.4 4 7"/></svg></div><h3>Artist Development</h3><p>Shaping your sound, image and story before the world hears it. We build artists, not just singles.</p></a><a href="services.html" class="card rv d2"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h2l2-6 3 12 3-9 2 6 2-3h6"/></svg></div><h3>Production</h3><p>Original beats and full productions built around your voice, from first idea to finished record.</p></a><a href="services.html" class="card rv d3"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3z"/><path d="M19 11a7 7 0 0 1-14 0M12 18v3M8 21h8"/></svg></div><h3>Recording &amp; Engineering</h3><p>Focused sessions with engineers who know how to pull the best take out of you.</p></a><a href="services.html" class="card rv d1"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg></div><h3>Mixing &amp; Mastering</h3><p>Loud, clean and competitive. Records that hold up next to anything on the charts.</p></a><a href="services.html" class="card rv d2"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M12 3a9 9 0 0 1 9 9"/></svg></div><h3>Release &amp; Distribution</h3><p>Every major platform, release planning, metadata and rollout handled right.</p></a><a href="services.html" class="card rv d3"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11v2a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1z"/><path d="M16 8a5 5 0 0 1 0 8M19 5a9 9 0 0 1 0 14"/></svg></div><h3>Marketing &amp; Promotion</h3><p>Campaigns, content and playlist strategy that put your music in front of real listeners.</p></a></div>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <div class="shead"><div><span class="kicker rv">From the booth to the stage</span><h2 class="rv d1">Where the work happens.</h2></div><p class="rv d2">Every Dry Ice record runs the same path: written and recorded with intent, mixed to compete, then pushed out with a real plan behind it.</p></div>
+    <div class="mosaic">
+      <div class="photo rv"><img src="img/booth.webp" alt="Condenser microphone with pop filter in a vocal booth" loading="lazy"><span class="tag">The booth</span></div>
+      <div class="photo rv d1"><img src="img/console.webp" alt="Engineer working a mixing console" loading="lazy"><span class="tag">The mix</span></div>
+      <div class="photo rv d2"><img src="img/vinyl.webp" alt="Colorful vinyl record spinning on a turntable" loading="lazy"><span class="tag">The release</span></div>
+      <div class="photo rv d3"><img src="img/crowd.webp" alt="Crowd with hands raised under blue concert lights" loading="lazy"><span class="tag">The stage</span></div>
+    </div>
+  </div>
+</section>
+<section class="band" style="background:var(--bg2)">
+  <div class="wrap">
+    <div class="shead"><div><span class="kicker rv">Getting signed</span><h2 class="rv d1">How it works.</h2></div><p class="rv d2">Here is what happens after you send us your music.</p></div>
+    <div class="steps">
+      <div class="step rv"><div class="n">1</div><h3>Submit</h3><p>Send your best two or three songs and a little about who you are through our submission page.</p></div>
+      <div class="step rv d1"><div class="n">2</div><h3>Listen</h3><p>Our A&amp;R team listens to every submission. If it connects, we reach out directly.</p></div>
+      <div class="step rv d2"><div class="n">3</div><h3>Meet</h3><p>We talk vision, goals and sound. You get to know us as much as we get to know you.</p></div>
+      <div class="step rv d3"><div class="n">4</div><h3>Build</h3><p>Once we sign, we get to work: records, rollout and a plan to grow your fanbase.</p></div>
+    </div>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap split rev">
+    <div class="glow-frame rv"><div class="photo"><img src="img/neumann.webp" alt="Studio condenser microphone close up" loading="lazy"><span class="tag">Your voice, front and center</span></div></div>
+    <div>
+      <span class="kicker rv">Who we sign</span>
+      <h2 class="rv d1">Who we are looking for.</h2>
+      <p class="lead rv d2">Artists with a clear identity, consistent output and the drive to build a career. Follower count matters less than the music.</p>
+      <div class="chips rv d3" style="margin:26px 0 34px"><span class="chip">Hip-Hop</span><span class="chip">Rap</span><span class="chip">R&amp;B</span><span class="chip">Pop</span><span class="chip">Alternative</span><span class="chip">Singer-Songwriters</span></div>
+      <div class="stat-row rv d4"><div><b>Every</b><span>submission gets listened to</span></div><div><b>In house</b><span>production and engineering</span></div><div><b>Direct</b><span>line to the people deciding</span></div></div>
+    </div>
+  </div>
+</section>
+<section class="band" style="padding-top:20px">
+  <div class="wrap">
+    <div class="cta rv">
+      <img class="bgimg" src="img/crowd2.webp" alt="" loading="lazy">
+      <span class="kicker">Now signing</span>
+      <h2>Now accepting submissions.</h2>
+      <p class="lead">Send us your music, or call to talk about what you are working on.</p>
+      <div class="btns" style="margin-top:28px"><a class="btn btn-primary" href="submit.html">Submit your music <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-ghost" href="tel:+13469068204"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> (346) 906-8204</a></div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <img class="flogo" src="img/logo.webp" alt="Dry Ice Records" width="150" height="137">
+        <p>Independent record label and production house. We sign, develop and release artists with a sound of their own.</p>
+      </div>
+      <div><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="label.html">The Label</a></li><li><a href="services.html">Services</a></li><li><a href="artists.html">Artists</a></li></ul></div>
+      <div><h4>Artists</h4><ul><li><a href="submit.html">Submit Your Music</a></li><li><a href="artists.html#lanes">Who We Sign</a></li><li><a href="submit.html#faq">Submission FAQ</a></li><li><a href="contact.html">Book Production</a></li></ul></div>
+      <div><h4>Get in touch</h4><a class="phone-big" href="tel:+13469068204">(346) 906-8204</a><p style="margin:0 0 18px">Call or text. A&amp;R, bookings and business.</p><a class="btn btn-ghost" href="contact.html">Contact us <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+    <div class="fbot"><span>&copy; <span id="yr">2026</span> Dry Ice Records. All rights reserved.</span><span>Now signing artists.</span></div>
+  </div>
+</footer>
+<a class="float-call" href="tel:+13469068204" aria-label="Call Dry Ice Records"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></a>
+<script src="main.js"></script>
+</body>
+</html>

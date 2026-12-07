@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Label | Dry Ice Records</title>
+<meta name="description" content="The story behind Dry Ice Records, a label with production in its DNA.">
+<meta name="theme-color" content="#05050a">
+<meta property="og:title" content="The Label | Dry Ice Records">
+<meta property="og:description" content="The story behind Dry Ice Records, a label with production in its DNA.">
+<meta property="og:image" content="img/logo.webp">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+.cold{position:relative;overflow:hidden;border-radius:30px;border:1px solid var(--line);background:radial-gradient(ellipse at 30% 50%,rgba(79,184,255,.15),transparent 60%),radial-gradient(ellipse at 80% 60%,rgba(109,60,240,.22),transparent 60%),#08080f;padding:clamp(40px,6vw,80px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;isolation:isolate}
+.cold .smoke{z-index:-1}
+.temp{font-family:'Inter Tight';font-weight:800;font-size:clamp(54px,7vw,104px);line-height:1;letter-spacing:-.04em;white-space:nowrap}
+.temp small{display:block;font-family:Manrope;font-weight:600;font-size:15px;letter-spacing:0;color:var(--dim);margin-top:16px}
+@media(max-width:800px){.cold{grid-template-columns:minmax(0,1fr)}}
+.quote{color:#fff;font-family:'Inter Tight';font-weight:700;font-size:clamp(26px,3.4vw,46px);line-height:1.15;max-width:22ch;margin:0 auto;text-align:center;text-wrap:balance}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Dry Ice Records home"><img src="img/logo-sm.webp" alt="Dry Ice Records logo" width="54" height="49"><span>DRY ICE RECORDS</span></a>
+    <nav class="links" aria-label="Main"><a href="index.html">Home</a><a href="label.html" class="on">The Label</a><a href="services.html">Services</a><a href="artists.html">Artists</a><a href="contact.html">Contact</a><a class="btn btn-primary" href="submit.html">Submit Music</a></nav>
+    <button class="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<main>
+
+<section class="phero">
+  <img class="bgimg" src="img/stage-bw.webp" alt="" fetchpriority="high">
+  <canvas class="smoke" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="crumbs rv"><a href="index.html">Home</a> &nbsp;/&nbsp; The Label</div>
+    <h1 class="rv d1">Built in the <span class="ice-text">studio</span>.</h1>
+    <p class="rv d2">Dry Ice Records was started to give serious artists a real home: a team that makes the music with you, releases it properly and stays in it for the long run.</p>
+    <div class="btns rv d3" style="margin-top:30px"><a class="btn btn-primary" href="submit.html">Submit your music <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-ghost" href="services.html">What we do</a></div>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap split">
+    <div>
+      <span class="kicker rv">Our story</span>
+      <h2 class="rv d1">Our story.</h2>
+      <p class="lead rv d2">Dry Ice started in the studio, not in an office. We spent our time making records, and we kept seeing talented artists stall because nobody around them could take the music the rest of the way.</p>
+      <p class="rv d3">So we built the thing we wished existed: a label with production in its DNA. When you sign with Dry Ice, the people producing your records are the same people planning your release and pushing it into the world. One vision, one team, no handoffs.</p>
+      <p class="rv d4">We keep the roster small on purpose. Every artist we sign gets real attention, real resources and a real plan.</p>
+    </div>
+    <div class="glow-frame rv d2"><div class="photo"><img src="img/producer.webp" alt="Producer wearing headphones at a large mixing console" loading="lazy"><span class="tag">Production in our DNA</span></div></div>
+  </div>
+</section>
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <div class="cold rv">
+      <canvas class="smoke" aria-hidden="true"></canvas>
+      <div class="temp ice-text">-109&deg;F<small>The temperature of dry ice</small></div>
+      <div>
+        <span class="kicker">Why "Dry Ice"</span>
+        <h2>Where the name comes from.</h2>
+        <p class="lead">Dry ice is what creates the fog that rolls across the biggest stages in the world. It is ice cold, and it makes everything around it look bigger.</p>
+        <p>That is the job. Stay cool under pressure, keep the work precise, and make our artists look and sound like they already belong on that stage.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="band" style="background:var(--bg2)">
+  <div class="wrap">
+    <div class="shead"><div><span class="kicker rv">What we stand for</span><h2 class="rv d1">How we work.</h2></div></div>
+    <div class="grid g4">
+      <div class="card rv"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 21c0-3.9 3.1-7 7-7s7 3.1 7 7"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14c2.4.8 4 3.4 4 7"/></svg></div><h3>Artist first</h3><p>Your vision leads. Our job is to sharpen it, not replace it.</p></div>
+      <div class="card rv d1"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h2l2-6 3 12 3-9 2 6 2-3h6"/></svg></div><h3>Sound over hype</h3><p>Great records come first. Marketing amplifies music that already hits.</p></div>
+      <div class="card rv d2"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Straight talk</h3><p>Clear terms, honest feedback and no surprises. You always know where you stand.</p></div>
+      <div class="card rv d3"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>The long game</h3><p>We sign careers, not moments. Every move is part of a bigger plan.</p></div>
+    </div>
+  </div>
+</section>
+<section class="band" style="padding-top:20px">
+  <div class="wrap">
+    <div class="cta rv">
+      <img class="bgimg" src="img/teal-stage.webp" alt="" loading="lazy">
+      <span class="kicker">Now signing</span>
+      <h2>Send us your music.</h2>
+      <p class="lead">Every submission is reviewed by our A&amp;R team.</p>
+      <div class="btns" style="margin-top:28px"><a class="btn btn-primary" href="submit.html">Submit your music <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-ghost" href="tel:+13469068204"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> (346) 906-8204</a></div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <img class="flogo" src="img/logo.webp" alt="Dry Ice Records" width="150" height="137">
+        <p>Independent record label and production house. We sign, develop and release artists with a sound of their own.</p>
+      </div>
+      <div><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="label.html">The Label</a></li><li><a href="services.html">Services</a></li><li><a href="artists.html">Artists</a></li></ul></div>
+      <div><h4>Artists</h4><ul><li><a href="submit.html">Submit Your Music</a></li><li><a href="artists.html#lanes">Who We Sign</a></li><li><a href="submit.html#faq">Submission FAQ</a></li><li><a href="contact.html">Book Production</a></li></ul></div>
+      <div><h4>Get in touch</h4><a class="phone-big" href="tel:+13469068204">(346) 906-8204</a><p style="margin:0 0 18px">Call or text. A&amp;R, bookings and business.</p><a class="btn btn-ghost" href="contact.html">Contact us <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+    <div class="fbot"><span>&copy; <span id="yr">2026</span> Dry Ice Records. All rights reserved.</span><span>Now signing artists.</span></div>
+  </div>
+</footer>
+<a class="float-call" href="tel:+13469068204" aria-label="Call Dry Ice Records"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></a>
+<script src="main.js"></script>
+</body>
+</html>
